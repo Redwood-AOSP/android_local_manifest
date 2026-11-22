@@ -14,10 +14,10 @@
              remote="Redwood-AOSP"
              revision="seventeen" />
 
-    <project path="device/xiaomi/redwood-kernel"
-             name="android_device_xiaomi_redwood-kernel"
+    <project path="kernel/xiaomi/redwood"
+             name="android_kernel_xiaomi_redwood"
              remote="Redwood-AOSP"
-             revision="scarlet" />
+             revision="redwood" />
 
     <project path="vendor/xiaomi/redwood-miuicamera"
              name="android_vendor_xiaomi_redwood-miuicamera"
